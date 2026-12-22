@@ -19,11 +19,11 @@ Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Registre o almoço com uma descrição, confira a data e mantenha a opção **Dentro da dieta**. Ao salvar, a refeição entra no histórico e o percentual é recalculado.
+Registre o almoço dentro da dieta. Depois, adicione um lanche fora dela. A proporção passa de 100% para 50% quando apenas uma das duas refeições atende à meta.
 
-_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+_Interface executada localmente com React Native Web. A captura não inclui recursos nativos, como notificações e alertas do sistema._
 
-| Formulário de refeição | Almoço registrado e percentual atualizado |
-| --- | --- |
-| <img src="docs/fluxo/1.png" width="310" alt="Formulário de refeição"> | <img src="docs/fluxo/2.png" width="310" alt="Almoço registrado e percentual atualizado"> |
+| Nova refeição | Almoço registrado | Lanche e percentual atualizado |
+| --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Nova refeição"> | <img src="docs/fluxo/2.png" width="310" alt="Almoço registrado"> | <img src="docs/fluxo/3.png" width="310" alt="Lanche e percentual atualizado"> |
 <!-- /fluxo -->
